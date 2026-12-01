@@ -18,7 +18,7 @@ released package yet, *build* has to be built.
 |---|---|---|---|---|
 | [asteroid-resources](https://github.com/NoszonyLab/asteroid-resources) | CPU, memory, processes, temperatures | | feed | |
 | [asteroid-files](https://github.com/NoszonyLab/asteroid-files) | file browser | a round screen | feed | |
-| [asteroid-ride](https://github.com/NoszonyLab/asteroid-ride) | cycling computer | GNSS on D-Bus as in meta-fresh, heart rate, barometer | coming | a ride outdoors |
+| [asteroid-ride](https://github.com/NoszonyLab/asteroid-ride) | cycling computer | a position source (meta-fresh, or geoclue in the image), see its README | coming | a ride outdoors, any other watch |
 | [asteroid-heart](https://github.com/NoszonyLab/asteroid-heart) | heart rate over the day, not a medical device | heart rate sensor in sensorfw as in meta-fresh | coming | |
 | [asteroid-assist](https://github.com/NoszonyLab/asteroid-assist) | Home Assistant Assist | microphone, Home Assistant at an `https://` address | coming | |
 | [asteroid-charge-control](https://github.com/NoszonyLab/asteroid-charge-control) | charge limit | `batt_full_capacity` in the kernel | feed | |
